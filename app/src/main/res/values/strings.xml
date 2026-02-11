@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Flight Search</string>
+    <string name="favorite_routes">Favorite routes</string>
+    <string name="flights_from">Flights from %s</string>
+    <string name="enter_departure_airport">Enter departure airport</string>
+    <string name="depart">DEPART</string>
+    <string name="arrive">ARRIVE</string>
+</resources>
