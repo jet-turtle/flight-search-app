@@ -34,7 +34,7 @@ abstract class FlightSearchDatabase : RoomDatabase() {
                     "flight_search_database"
                 )
                     .createFromAsset("flight_search.db")
-                    .fallbackToDestructiveMigration(dropAllTables = true)
+                    //.fallbackToDestructiveMigration(dropAllTables = true)
                     .build()
                     .also { Instance = it }
             }
